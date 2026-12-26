@@ -1,0 +1,28 @@
+name: Voces de los narradores
+# Graba con las voces del juego las frases nuevas que se publican desde el panel de administrador.
+on:
+  push:
+    branches: [main]
+    paths: ['contenido/contenido.json', 'voces/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: voces, cancel-in-progress: true }
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: voces/requisitos.txt }
+      - uses: actions/cache@v4
+        with: { path: modelos, key: modelos-voces-v1 }
+      - run: sudo apt-get install -y -q ffmpeg && pip install -q -r voces/requisitos.txt
+      - run: test ! -f contenido/contenido.json || python voces/grabar.py contenido modelos
+      - name: Guardar las grabaciones
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A contenido; git diff --cached --quiet && exit 0
+          git commit -m "Voces de los narradores"
+          git push || (git pull --rebase && git push)
