@@ -4,7 +4,9 @@
 
 ![The Dominican Republic circuit in the game](imagenes/autodromo.webp)
 
-**[Watch the 39-second video](https://github.com/santo29/nitro-world-riders-downloads/blob/main/video/nitro-world-riders.mp4)** (flashing lights)
+![Moments from the official video](imagenes/avance.webp)
+
+[Download the full 39-second video](https://github.com/santo29/nitro-world-riders-downloads/raw/main/video/nitro-world-riders.mp4) (MP4, 9 MB). It has flashing lights.
 
 | | |
 |---|---|
