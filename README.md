@@ -4,6 +4,8 @@
 
 ![The Dominican Republic circuit in the game](imagenes/autodromo.webp)
 
+**[Watch the 39-second video](https://github.com/santo29/nitro-world-riders-downloads/blob/main/video/nitro-world-riders.mp4)** (flashing lights)
+
 | | |
 |---|---|
 | ![Racing at Autódromo de las Américas](imagenes/carrera.webp) | ![Speaker wall at the Car Show](imagenes/car-show.webp) |
