@@ -2,28 +2,18 @@
  "es": {
   "KLK Marketplace": "Ka Ele Ka Márketpleis",
   "Ráfaga Studio": "Ráfaga Estudio",
-  "ViralTech AI": "Viral Tec, ei ai",
-  "StreamAI Studio": "Estrim ei ai Estudio",
-  "ScamShield": "Eskam Shild",
-  "Dominó Real RD": "Dominó Real, erre de"
+  "StreamAI Studio": "Estrim ei ai Estudio"
  },
  "en": {
-  "Mega Descubiertos": "Mega Des-coo-bee-air-tos",
   "Ráfaga Studio": "Raffaga Studio"
  },
  "pt": {
-  "ViralTech AI": "Virau Téc, ei ai",
   "StreamAI Studio": "Strím, ei ai, Estúdio"
  },
- "it": {
-  "ViralTech AI": "Viral Tek, ei ai",
-  "Dominó Real RD": "Dominó Real, erre di"
- },
+ "it": {},
  "fr": {
   "KLK Marketplace": "Ka Elle Ka Markète Plèsse",
-  "Ráfaga Studio": "Rafaga Stoudio",
-  "Dominó Real RD": "Dominó Réal, erre dé",
-  "ScamShield": "Skame Childe"
+  "Ráfaga Studio": "Rafaga Stoudio"
  },
  "de": {
   "KLK Marketplace": "Ka El Ka Marketpläis",
@@ -32,10 +22,6 @@
  "ja": {
   "KLK Marketplace": "ケーエルケー・マーケットプレイス",
   "Ráfaga Studio": "ラファガ・スタジオ",
-  "ViralTech AI": "バイラルテック・エーアイ",
-  "StreamAI Studio": "ストリームエーアイ・スタジオ",
-  "Dominó Real RD": "ドミノ・レアル・アールディー",
-  "Mega Descubiertos": "メガ・デスクビエルトス",
-  "ScamShield": "スキャムシールド"
+  "StreamAI Studio": "ストリームエーアイ・スタジオ"
  }
 }

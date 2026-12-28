@@ -4,9 +4,17 @@
 
 ![The Dominican Republic circuit in the game](imagenes/autodromo.webp)
 
-## Free trial
+| | |
+|---|---|
+| ![Racing at Autódromo de las Américas](imagenes/carrera.webp) | ![Speaker wall at the Car Show](imagenes/car-show.webp) |
+| ![Tokyo circuit](imagenes/tokio.webp) | ![Dubai circuit](imagenes/dubai.webp) |
+| ![Rio circuit](imagenes/rio.webp) | ![Wheelie at the Car Show](imagenes/caballito.webp) |
 
-Play the whole game free for 7 days. No card, no sign-up and nothing to cancel. When the 7 days end you keep a free edition with two circuits, Autódromo de las Américas and Neo Tokyo 2099, and all your bikes and progress. The full version will be sold in a store later on.
+## Free until January 31, 2027
+
+The whole game is free during the launch season. No card, no sign-up and nothing to cancel. From February 1, anyone who opens it for the first time gets a 7-day trial of everything, and then keeps a free edition with two circuits, Autódromo de las Américas and Neo Tokyo 2099, with all their bikes and progress. The full version will be sold in a store later on.
+
+Nothing is sold inside the game. Bikes, parts and paint are earned with the coins you win by racing.
 
 ## Download
 
@@ -22,7 +30,9 @@ The game has flashing lights and fast motion. Do not play it if you have photose
 
 ## Descarga en español
 
-Prueba el juego completo gratis durante 7 días, sin tarjeta ni registro. Al terminar te quedas con una edición gratis de dos pistas, Autódromo de las Américas y Neo Tokio 2099, con tus motos y tu progreso. La versión completa se venderá más adelante en una tienda.
+Todo el juego es gratis hasta el 31 de enero de 2027, sin tarjeta ni registro. Desde el 1 de febrero, quien lo abra por primera vez tiene 7 días con todo y después una edición gratis de dos pistas, Autódromo de las Américas y Neo Tokio 2099, con sus motos y su progreso. La versión completa se venderá más adelante en una tienda.
+
+Dentro del juego no se vende nada: las motos, las piezas y las pinturas se consiguen con las monedas que ganas corriendo.
 
 Baja `NITRO-WORLD-RIDERS-Setup-….exe` de la [última versión](https://github.com/santo29/nitro-world-riders-downloads/releases/latest) y ábrelo. Se instala solo para tu usuario y se actualiza por su cuenta: las versiones nuevas se descargan mientras juegas y se instalan al cerrar.
 

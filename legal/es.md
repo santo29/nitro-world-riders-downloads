@@ -4,7 +4,7 @@
 
 NITRO WORLD RIDERS es un juego de carreras de motos en 3D para PC y navegador. Cada circuito está en un país distinto, con su bandera, su público y su música.
 
-Lo creó Santo Montilla, desarrollador de software independiente, con su estudio. Del mismo estudio son ViralTech, Ráfaga Studio, StreamAI Studio, KLK Marketplace y El Futuro 24/7, las marcas que verás en las vallas.
+Lo creó Santo Montilla, desarrollador de software independiente, con su estudio. Del mismo estudio son Ráfaga Studio, StreamAI Studio y KLK Marketplace, las marcas que verás en las vallas.
 
 ### Cómo está hecho
 
@@ -62,15 +62,17 @@ Si esta política cambia, la nueva versión sale aquí con su fecha. Última act
 
 Puedes instalar el juego y jugar en tus equipos para uso personal. El juego, su código, su nombre, su logo y su música son de Santo Montilla o de sus licenciantes. No puedes venderlo, copiarlo para repartirlo, modificarlo para distribuirlo ni saltarte sus límites.
 
-### Prueba gratis
+### Temporada gratis y prueba
 
-La prueba dura 7 días desde la primera vez que abres el juego y trae todo el contenido. No pide tarjeta y no cobra nada al terminar.
+Durante la temporada de lanzamiento, todo el juego es gratis hasta el 31 de enero de 2027 incluido. No pide tarjeta y no cobra nada al terminar. Después, quien lo abra por primera vez tiene una prueba de 7 días con todo el contenido.
 
 Después queda la edición gratis, sin límite de tiempo, con dos pistas: Autódromo de las Américas y Neo Tokio 2099. Tu progreso sigue guardado.
 
 ### Versión completa y compras
 
 Cuando la versión completa esté a la venta, la tienda te mostrará el precio, los impuestos y las condiciones de devolución antes de pagar. Las monedas del juego se ganan jugando: no son dinero, no se compran y no se cambian por dinero. No hay cajas sorpresa ni apuestas.
+
+Todo lo que hay dentro del juego (motos, piezas, accesorios y pases) se consigue jugando: no vendemos nada dentro del juego.
 
 ### Convivencia
 

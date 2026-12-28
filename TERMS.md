@@ -8,15 +8,17 @@
 
 You may install the game and play it on your computers for personal use. The game, its code, name, logo and music belong to Santo Montilla or his licensors. You may not sell it, copy it to share it, modify it for distribution or bypass its limits.
 
-### Free trial
+### Free season and trial
 
-The trial lasts 7 days from the first time you open the game and includes all the content. It asks for no card and charges nothing when it ends.
+During the launch season the whole game is free up to and including January 31, 2027. It asks for no card and charges nothing when it ends. After that, anyone opening it for the first time gets a 7-day trial with all the content.
 
 After that you keep the free edition, with no time limit and two tracks: Autódromo de las Américas and Neo Tokyo 2099. Your progress stays saved.
 
 ### Full version and purchases
 
 When the full version goes on sale, the store will show you the price, taxes and refund conditions before you pay. Game coins are earned by playing: they are not money, cannot be bought and cannot be exchanged for money. There are no loot boxes and no gambling.
+
+Everything inside the game (bikes, parts, accessories and passes) is earned by playing: we sell nothing inside the game.
 
 ### Fair play
 
@@ -44,15 +46,17 @@ If you do not accept these terms, do not use the game; you can uninstall it at a
 
 Puedes instalar el juego y jugar en tus equipos para uso personal. El juego, su código, su nombre, su logo y su música son de Santo Montilla o de sus licenciantes. No puedes venderlo, copiarlo para repartirlo, modificarlo para distribuirlo ni saltarte sus límites.
 
-### Prueba gratis
+### Temporada gratis y prueba
 
-La prueba dura 7 días desde la primera vez que abres el juego y trae todo el contenido. No pide tarjeta y no cobra nada al terminar.
+Durante la temporada de lanzamiento, todo el juego es gratis hasta el 31 de enero de 2027 incluido. No pide tarjeta y no cobra nada al terminar. Después, quien lo abra por primera vez tiene una prueba de 7 días con todo el contenido.
 
 Después queda la edición gratis, sin límite de tiempo, con dos pistas: Autódromo de las Américas y Neo Tokio 2099. Tu progreso sigue guardado.
 
 ### Versión completa y compras
 
 Cuando la versión completa esté a la venta, la tienda te mostrará el precio, los impuestos y las condiciones de devolución antes de pagar. Las monedas del juego se ganan jugando: no son dinero, no se compran y no se cambian por dinero. No hay cajas sorpresa ni apuestas.
+
+Todo lo que hay dentro del juego (motos, piezas, accesorios y pases) se consigue jugando: no vendemos nada dentro del juego.
 
 ### Convivencia
 

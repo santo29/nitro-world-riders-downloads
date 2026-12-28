@@ -4,7 +4,7 @@
 
 NITRO WORLD RIDERS est un jeu de course de motos en 3D pour PC et navigateur. Chaque circuit se trouve dans un pays différent, avec son drapeau, son public et sa musique.
 
-Il a été créé par Santo Montilla, développeur de logiciels indépendant, avec son studio. Le même studio propose ViralTech, Ráfaga Studio, StreamAI Studio, KLK Marketplace et El Futuro 24/7, les marques que vous verrez au bord de la piste.
+Il a été créé par Santo Montilla, développeur de logiciels indépendant, avec son studio. Le même studio propose Ráfaga Studio, StreamAI Studio et KLK Marketplace, les marques que vous verrez au bord de la piste.
 
 ### Comment il est fait
 
@@ -62,15 +62,17 @@ Si cette politique change, la nouvelle version paraît ici avec sa date. Derniè
 
 Vous pouvez installer le jeu et y jouer sur vos ordinateurs pour un usage personnel. Le jeu, son code, son nom, son logo et sa musique appartiennent à Santo Montilla ou à ses concédants. Vous ne pouvez pas le vendre, le copier pour le partager, le modifier pour le distribuer ni contourner ses limites.
 
-### Essai gratuit
+### Saison gratuite et essai
 
-L’essai dure 7 jours à partir de la première ouverture du jeu et comprend tout le contenu. Aucune carte n’est demandée et rien n’est facturé à la fin.
+Pendant la saison de lancement, tout le jeu est gratuit jusqu’au 31 janvier 2027 inclus. Aucune carte n’est demandée et rien n’est facturé à la fin. Ensuite, toute personne qui l’ouvre pour la première fois dispose d’un essai de 7 jours avec tout le contenu.
 
 Ensuite, vous gardez l’édition gratuite, sans limite de temps, avec deux circuits : Autódromo de las Américas et Neo Tokyo 2099. Votre progression reste enregistrée.
 
 ### Version complète et achats
 
 Lorsque la version complète sera en vente, la boutique affichera le prix, les taxes et les conditions de remboursement avant le paiement. Les pièces du jeu se gagnent en jouant : ce n’est pas de l’argent, elles ne s’achètent pas et ne s’échangent pas contre de l’argent. Il n’y a ni coffres surprises ni paris.
+
+Tout ce que contient le jeu (motos, pièces, accessoires et pass) se gagne en jouant : nous ne vendons rien à l’intérieur du jeu.
 
 ### Bon comportement
 

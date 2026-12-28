@@ -4,7 +4,7 @@
 
 NITRO WORLD RIDERS ist ein 3D-Motorradrennspiel für PC und Browser. Jede Strecke liegt in einem anderen Land, mit eigener Flagge, eigenem Publikum und eigener Musik.
 
-Entwickelt hat es Santo Montilla, unabhängiger Softwareentwickler, mit seinem Studio. Vom selben Studio sind ViralTech, Ráfaga Studio, StreamAI Studio, KLK Marketplace und El Futuro 24/7, die Marken an der Strecke.
+Entwickelt hat es Santo Montilla, unabhängiger Softwareentwickler, mit seinem Studio. Vom selben Studio sind Ráfaga Studio, StreamAI Studio und KLK Marketplace, die Marken an der Strecke.
 
 ### Wie es entstanden ist
 
@@ -62,15 +62,17 @@ Im Bereich Konto kannst du Land, Team und Passwort ändern und das Konto lösche
 
 Du darfst das Spiel auf deinen Computern für den privaten Gebrauch installieren und spielen. Spiel, Code, Name, Logo und Musik gehören Santo Montilla oder seinen Lizenzgebern. Du darfst es nicht verkaufen, zur Weitergabe kopieren, zur Verbreitung verändern oder seine Grenzen umgehen.
 
-### Kostenlose Testphase
+### Kostenlose Saison und Testphase
 
-Die Testphase dauert 7 Tage ab dem ersten Start und enthält alle Inhalte. Es wird keine Karte verlangt und am Ende nichts berechnet.
+In der Startsaison ist das ganze Spiel bis einschließlich 31. Januar 2027 kostenlos. Es wird keine Karte verlangt und am Ende nichts berechnet. Danach erhält jeder, der es zum ersten Mal öffnet, eine Testphase von 7 Tagen mit allen Inhalten.
 
 Danach bleibt die kostenlose Ausgabe ohne Zeitlimit mit zwei Strecken: Autódromo de las Américas und Neo Tokyo 2099. Dein Fortschritt bleibt gespeichert.
 
 ### Vollversion und Käufe
 
 Sobald die Vollversion verkauft wird, zeigt dir der Store vor der Zahlung Preis, Steuern und Rückgabebedingungen. Münzen verdienst du durch Spielen: Sie sind kein Geld, können nicht gekauft und nicht in Geld getauscht werden. Es gibt keine Lootboxen und kein Glücksspiel.
+
+Alles im Spiel (Motorräder, Teile, Zubehör und Pässe) verdienst du durch Spielen: Wir verkaufen nichts im Spiel.
 
 ### Fairer Umgang
 
