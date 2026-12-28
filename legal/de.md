@@ -26,13 +26,13 @@ Wir verkaufen deine Daten nicht, es gibt keine Tracker und keine Werbung Dritter
 
 ### Was auf deinem Computer bleibt
 
-Im Windows-Programm werden dein Konto, dein Fortschritt, deine Einstellungen, dein Profilbild und die Songs, die du hinzufügst, auf deinem Computer gespeichert. Auch das Datum des ersten Starts wird gespeichert, um die Testtage zu zählen.
+Im Windows-Programm werden deine Einstellungen, dein Profilfoto, die Songs, die du hinzufügst, und, wenn du ohne Konto spielst, dein Fortschritt auf deinem Computer gespeichert. Gespeichert wird auch das Datum, an dem du das Spiel zum ersten Mal geöffnet hast, um die Testtage zu zählen.
 
 Beim Deinstallieren bleibt der Datenordner erhalten, damit du deinen Fortschritt nicht verlierst. Um alles zu löschen, entferne den Ordner „NITRO WORLD RIDERS“ in %APPDATA%.
 
 ### Wenn du ein Konto anlegst
 
-Gespeichert werden dein Spitzname, dein Land und dein Team, falls du sie angibst, dein Passwort als nicht lesbarer Fingerabdruck und deine E-Mail verschlüsselt, nur zur Wiederherstellung des Zugangs. Spielst du auf einem Online-Server, liegen diese Daten und dein Fortschritt auf diesem Server. Deine Netzwerkadresse wird kurz zum Schutz vor Missbrauch genutzt und nicht archiviert.
+Wir speichern deinen Spitznamen, dein Land und dein Team, falls du sie angibst, dein Passwort als unlesbaren Prüfwert und deine verschlüsselte E-Mail-Adresse, die nur dazu dient, den Zugang wiederherzustellen. Diese Daten und dein Fortschritt liegen auf dem Spielserver bei Render (USA), mit verschlüsselten Sicherungskopien bei Supabase (USA). Wenn du dein Konto löschst, verschwindet es sofort vom Server und aus den Sicherungen, sobald diese erneuert werden. Deine Netzwerkadresse wird kurz genutzt, um Missbrauch zu bremsen, und von uns nicht archiviert.
 
 ### Chat, Kamera und Mikrofon
 
@@ -54,7 +54,7 @@ Im Bereich Konto kannst du Land, Team und Passwort ändern und das Konto lösche
 
 ### Änderungen
 
-Ändert sich diese Erklärung, erscheint die neue Fassung hier mit Datum. Letzte Aktualisierung: 27. Dezember 2026. Kontakt: <https://github.com/santo29/nitro-world-riders-downloads/issues>
+Ändert sich diese Erklärung, erscheint die neue Fassung hier mit Datum. Letzte Aktualisierung: 28. Dezember 2026. Kontakt: <https://github.com/santo29/nitro-world-riders-downloads/issues>
 
 ## Nutzungsbedingungen
 
@@ -92,7 +92,7 @@ Das Spiel wird so bereitgestellt, wie es ist. Wir arbeiten daran, dass es gut l�
 
 ### Schluss
 
-Wenn du diese Bedingungen nicht annimmst, nutze das Spiel nicht; du kannst es jederzeit deinstallieren. Es gilt das Recht des Wohnsitzlandes des Autors, ohne dir den Schutz des Rechts deines Landes zu nehmen. Letzte Aktualisierung: 27. Dezember 2026. Kontakt: <https://github.com/santo29/nitro-world-riders-downloads/issues>
+Wenn du diese Bedingungen nicht annimmst, nutze das Spiel nicht; du kannst es jederzeit deinstallieren. Es gilt das Recht des Wohnsitzlandes des Autors, ohne dir den Schutz des Rechts deines Landes zu nehmen. Letzte Aktualisierung: 28. Dezember 2026. Kontakt: <https://github.com/santo29/nitro-world-riders-downloads/issues>
 
 ## Hinweise
 

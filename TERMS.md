@@ -38,7 +38,7 @@ The game is provided as it is. We work to keep it running well, but we cannot pr
 
 ### Final
 
-If you do not accept these terms, do not use the game; you can uninstall it at any time. The law of the author's country of residence applies, without removing the protection of the law of yours. Last updated: December 27, 2026. Contact: <https://github.com/santo29/nitro-world-riders-downloads/issues>
+If you do not accept these terms, do not use the game; you can uninstall it at any time. The law of the author's country of residence applies, without removing the protection of the law of yours. Last updated: December 28, 2026. Contact: <https://github.com/santo29/nitro-world-riders-downloads/issues>
 
 ## Términos de uso
 
@@ -76,4 +76,4 @@ El juego se entrega tal como está. Trabajamos para que funcione bien, pero no p
 
 ### Final
 
-Si no aceptas estos términos, no uses el juego; puedes desinstalarlo cuando quieras. Se aplica la ley del país donde reside el autor, sin quitarte la protección de la ley del tuyo. Última actualización: 27 de diciembre de 2026. Contacto: <https://github.com/santo29/nitro-world-riders-downloads/issues>
+Si no aceptas estos términos, no uses el juego; puedes desinstalarlo cuando quieras. Se aplica la ley del país donde reside el autor, sin quitarte la protección de la ley del tuyo. Última actualización: 28 de diciembre de 2026. Contacto: <https://github.com/santo29/nitro-world-riders-downloads/issues>
